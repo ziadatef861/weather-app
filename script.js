@@ -21,7 +21,7 @@ async function fetchWeather(city) {
     locationEl.textContent = data.name;
     timeEl.textContent = new Date().toLocaleString('en-US', { weekday: 'short', hour: '2-digit', minute: '2-digit' });
     conditionEl.textContent = data.weather[0].description;
-    imgEl.innerHTML = `<img src="<https://openweathermap.org/img/wn/${data.weather>[0].icon}@2x.png" alt="weather icon">`;
+    imgEl.innerHTML = `<img src="https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png" alt="weather icon">`;
   } catch (error) {
     alert('City not found!');
   }
